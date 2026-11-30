@@ -1,12 +1,13 @@
 {
   "games": [
     {
-      "id": "astro_test_1",
-      "title": "Astro Odyssey",
-      "description": "My first sci-fi game in Astro Launcher",
+      "id": "fourteen_days",
+      "title": "Fourteen Days",
+      "description": "Официальный релиз игры в Astro Launcher.",
       "price": "Free",
       "coverUrl": "",
-      "downloadUrl": ""
+      "downloadUrl": "https://github.com/xzcz622-coder/astro-store/releases/download/v1.0/FourteenDays.1.zip",
+      "exePath": ""
     }
   ]
 }
