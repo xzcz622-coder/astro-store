@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "url": "https://github.com",
-  "changelog": "Первый публичный релиз Astro Launcher"
+  "changelog": "Отключено подтверждение почты при регистрации"
 }
